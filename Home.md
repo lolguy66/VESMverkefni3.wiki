@@ -1,0 +1,1 @@
+Velkomin í wiki'ið fyrir Verkfefni 3 í Verk.
